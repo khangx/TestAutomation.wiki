@@ -4,7 +4,7 @@
    * Group Progress
    * Goal - Milestone
 * Create and distribute work load
-** can be based on skill levels of each teammate
+   * can be based on skill levels of each teammate
 * Gets along well with others, and able to receive / give hard humor
 * Open minded to receive and think about new innovative solutions to improve anything
 
