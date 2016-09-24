@@ -7,4 +7,7 @@
    * can be based on skill levels of each teammate
 * Gets along well with others, and able to receive / give hard humor
 * Open minded to receive and think about new innovative solutions to improve anything
+* Decisive and flexible
+  * Decisive about decisions to get moving
+  * Flexible to adjust for continual optimizing and growth
 
