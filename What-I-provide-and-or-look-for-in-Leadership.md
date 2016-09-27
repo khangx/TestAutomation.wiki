@@ -10,4 +10,5 @@
 * Decisive and flexible
   * Decisive about decisions to get moving
   * Flexible to adjust for continual optimizing and growth
+* Inventive and willingness to research new approaches and tools
 
