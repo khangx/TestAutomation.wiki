@@ -3,8 +3,25 @@
    * Group metrics
    * Group Progress
    * Goal - Milestone
+   * Think out of the box. Think ahead in the long run and not just what is current facing
+* Project and testing features
+   * Build out test plans to cover core feature testing
+   * Smoke tests
+   * Functional Acceptance tests
+   * User story tests
+   * Negative tests
+   * A|B testing
+   * Flexible and rotating smaller suites if time is short, and agile is fast pace weekly sprints 
 * Create and distribute work load
-   * can be based on skill levels of each teammate
+   * Can be based on skill levels of each teammate
+   * Task individuals with what they are good at, and like doing (optimal for progress)
+   * Incremental growth tasks for those that wish to grow their skills
+   * Compartmentalize functional, UI, API, and backend testing
+* Documentation
+   * Share and instruct on standard best practice procedures
+   * Give examples to lead as show and tell
+   * Clear and concise steps, but not too specific that documentation updating is required daily
+   * Screenshots and Screencast where complexity is involved, and images or videos can lead the way
 * Gets along well with others, and able to receive / give hard humor
 * Open minded to receive and think about new innovative solutions to improve anything
 * Decisive and flexible
