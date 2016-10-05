@@ -7,5 +7,5 @@ For this basic project, only to show the potential of a simple and elegant frame
 </p>
 
 <p>
-I am using http://www.seleniumframework.com/Practiceform/ as a demo for this. And only the left side of the page. The other stuff on the page are apparently non functional at the time of coding this.
+I am using http://www.imdb.com/ as a demo.
 </p>
