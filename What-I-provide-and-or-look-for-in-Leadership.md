@@ -1,4 +1,5 @@
 ### What is a great leader, and what skills do they posses?
+The bullleted list here are some examples of a good leadership should be capable of. A good leader will also lead by good example. Show and lead others to follow the path of completing tasks on time, and excel as time progresses. An attitude that that can push forward in growth.
 * Ability to collect and share high level overview of the project to their team
    * Group metrics
    * Group Progress
