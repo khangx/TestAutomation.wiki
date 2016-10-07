@@ -1,2 +1,6 @@
 ![Overview](https://s18.postimg.org/5sk8lmal5/overview.png)
 ![Failure](https://s18.postimg.org/ls2w566mx/Untitled.png)
+![Console debug mode](https://s13.postimg.org/80lvehouf/consold_debug_out.png)
+![Console default mode](https://s13.postimg.org/pf63mrlzb/console_default_out.png)
+![HTML Logging Debug out](https://s13.postimg.org/e43fyef47/debug_html_out.png)
+![HTML Default mode](https://s13.postimg.org/tqupbrsw7/default_html_out.png)
