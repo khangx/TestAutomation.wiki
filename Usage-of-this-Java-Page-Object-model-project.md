@@ -9,6 +9,6 @@ Each page object should have another class associated, a verify class. This is a
 
 ***
 ### Why the skeleton interfaces you may ask
-Well, the skeleton form is there for structure and to enforce that certain functionality remain on the page object. If a Jr. engineer comes in and starts changing parameters that doesn't adhere to the skeleton design, Java will start throwing errors, which is good defensive coding. Of course, this doesn't mean everything needs a skeleton, just that we can use this mechanism to build a skeleton for methods that is desired to remain intact, methods that could be considered to be there for a long time such as verifying page title.
+Well, the skeleton form is there for structure and to enforce that certain functionality remain on the page object. If a Jr. engineer comes in and starts changing parameters that doesn't adhere to the skeleton design, Java will start throwing errors, which is good defensive coding. Of course, this doesn't mean everything needs a skeleton, just that we can use this mechanism to build a skeleton for methods that is desired to remain intact, methods that could be considered to be there for a long time such as verifying page title. And we can do this as a quick standard setup. Sr. Engineer can build the skeleton and hand it off to a peer to implement as a task.
 
 This also allows us to do the documenting in the interfaces instead of the actual page object class. Thus keeping our class clutter free, easier to debug and do code reviews.
